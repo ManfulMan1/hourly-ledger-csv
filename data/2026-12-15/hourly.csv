@@ -1,0 +1,2 @@
+ts_utc,unix,iso_week,weekday,hour_utc,day_of_year,month,quarter,is_month_start,is_quarter_start,kyiv,new_york,checksum,format
+2026-12-15T06:05:09+00:00,1797314709,51,2,6,349,12,4,0,0,2026-12-15T08:05:09+02:00,2026-12-15T01:05:09-05:00,66ba0e8f7c07,csv-ledger-v1
